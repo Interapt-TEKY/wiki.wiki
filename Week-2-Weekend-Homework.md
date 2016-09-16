@@ -22,9 +22,7 @@ Answer each problem in a JavaScript file formatted like so:
     // Problem 5 
     Problem 5 Code Here
 
-Name the file yourname.js. Submit the file to your TA's folder in the following Google Drive: 
-
-[TEKY 1 Weekend Homework](https://drive.google.com/drive/folders/0B-M-L-W_sWqrZjJzZUZfMDlIMmc?usp=sharing)
+Name the file yourname.js. Submit it to your TA through a private message on Slack. Good luck and happy coding!
 
 ## Example Problem + Answer
 
