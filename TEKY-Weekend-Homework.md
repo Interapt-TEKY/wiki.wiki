@@ -55,7 +55,7 @@ Initialize a new array and fill it with the numbers 1 through 10. Then, remove t
 
 ## Problem 4
 
-Create a function with two parameters. This function will be passed two numbers as arguments. Calculate the sum of the parameters. If the sum is greater than 12, the function should return true. If not it should return false. Be sure to use an understandable function name.
+Create a function with two parameters. This function will be passed two numbers as arguments. Calculate the sum of the parameters. If the sum is less than or equal to 25, the function should return true. If not it should return false. Be sure to use an understandable function name.
 
 ## Problem 5
 
