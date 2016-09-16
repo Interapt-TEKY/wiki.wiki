@@ -8,19 +8,19 @@ Answer each problem in a JavaScript file formatted like so:
     // Name, TA Name, Date
 
     // Problem 1 
-    Question 1 Code Here
+    Problem 1 Code Here
 
     // Problem 2 
-    Question 2 Code Here
+    Problem 2 Code Here
 
     // Problem 3
-    Question 3 Code Here
+    Problem 3 Code Here
 
     // Problem 4 
-    Question 4 Code Here
+    Problem 4 Code Here
 
     // Problem 5 
-    Question 5 Code Here
+    Problem 5 Code Here
 
 ## Example Problem + Answer
 
