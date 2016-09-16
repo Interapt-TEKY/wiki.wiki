@@ -1,4 +1,4 @@
-# TEKY Week 2 Weekend Homework
+# TEKY Weekend Homework
 
 ## Instructions
 
