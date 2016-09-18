@@ -19,7 +19,7 @@
   - Project: _Coming soon..._
 
   - Monday: **Intro to jQuery**
-    - Overview: Intro to jQuery, practice and challenges
+    - Overview: Intro to jQuery, practice, and challenges
     - Ribbon Cutting 3:00pm - 5:00pm
 
   - Tuesday: **Bootstrap & Guessing Game**
