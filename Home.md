@@ -1,125 +1,32 @@
 # TEKY1 Wiki
 
-## DISC
-  - links go here
-  - like this: www.google.com
-  - [or this](www.google.com)
-  - [Free Code Camp](http://www.freecodecamp.org)
-
 ## Weeks 1 - 10
 
 #### Week 1
-  - Monday
-    - [Homework](https://docs.google.com/a/interapthq.com/document/d/1_S5dyA0MoR0UdoX_jcwNbbQVhTbv4MZk4SJSI6KylWs/edit?usp=sharing)
-  - Tuesday
-    - [Homework](https://docs.google.com/a/interapthq.com/document/d/1TJOOHSuIQyiepPUPW-psFb3v9RnjrgxmlyWuyPQFPbM/edit?usp=sharing)
-  - Wednesday
-  - Thursday
-  - Friday
+  - Monday: **Intro to HTML / CSS**
+    - Overview: HTML, CSS, DOM
+  - Tuesday: **Intro to JavaScript**
+    - Overview: Strings, Ints, Booleans, Control Flow (Loops), Store Challenge
+  - Wednesday: **JS Basics: Data Types**
+    - Overview: Strings, Booleans, Conditionals, Functions, Store App Review
+  - Thursday: **JS Basics: Arrays and DOM Manipulation**
+    - Overview: Arrays, DOM Manipulation, Events, Store App
+  - Friday: **JS Object Oriented**
+    - Overview: OOP, Review, Knowledge Check
+    - Performance Evaluation
 
 #### Week 2
-  - Monday
-  - Tuesday
-  - Wednesday
-  - Thursday
-  - Friday
-
-#### Week 3
-  - Monday
-  - Tuesday
-  - Wednesday
-  - Thursday
-  - Friday
-
-### Week 4
-  - Monday
-  - Tuesday
-  - Wednesday
-  - Thursday
-  - Friday
-
-### Week 5
-  - Monday
-  - Tuesday
-  - Wednesday
-  - Thursday
-  - Friday
-
-### Week 6
-  - Monday
-  - Tuesday
-  - Wednesday
-  - Thursday
-  - Friday
-
-### Week 7
-  - Monday
-  - Tuesday
-  - Wednesday
-  - Thursday
-  - Friday
-
-### Week 8
-  - Monday
-  - Tuesday
-  - Wednesday
-  - Thursday
-  - Friday
-
-### Week 9
-  - Monday
-  - Tuesday
-  - Wednesday
-  - Thursday
-  - Friday
-
-### Week 10
-  - Monday
-  - Tuesday
-  - Wednesday
-  - Thursday
-  - Friday
-
-## Weeks 11 - 16
-
-### Week 11
-  - Monday
-  - Tuesday
-  - Wednesday
-  - Thursday
-  - Friday
-
-### Week 12
-  - Monday
-  - Tuesday
-  - Wednesday
-  - Thursday
-  - Friday
-
-### Week 13
-  - Monday
-  - Tuesday
-  - Wednesday
-  - Thursday
-  - Friday
-
-### Week 14
-  - Monday
-  - Tuesday
-  - Wednesday
-  - Thursday
-  - Friday
-
-### Week 15
-  - Monday
-  - Tuesday
-  - Wednesday
-  - Thursday
-  - Friday
-
-### Week 16
-  - Monday
-  - Tuesday
-  - Wednesday
-  - Thursday
-  - Friday
+  - Monday: **Intro to jQuery**
+    - Overview: Intro to jQuery, practice and challenges
+    - Ribbon Cutting 3:00pm - 5:00pm
+  - Tuesday: **Bootstrap & Guessing Game**
+    - Overview: Boostrap, portfolio lab, guessing game
+    - Office Hours 5:00pm - 6:00pm
+  - Wednesday: **Node and AJAX**
+    - Overview: Node and AJAX, AJAX practice and challenges
+    - Office Hours 5:00pm - 6:00pm
+  - Thursday: **Angular and MEAN**
+    - Overview: Intro to Angular, MEAN stack
+  - Friday: **JavaScript, The Good Parts**
+    - Overview: Javascript, the Good Parts, Review
+    - Student Feedback Form: 
