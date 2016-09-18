@@ -1,7 +1,3 @@
-# TEKY1 Wiki
-
-## Weeks 1 - 10
-
 #### Week 1
   - Monday: **Intro to HTML / CSS**
     - Overview: HTML, CSS, DOM
