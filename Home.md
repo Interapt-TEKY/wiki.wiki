@@ -29,4 +29,4 @@
     - Overview: Intro to Angular, MEAN stack
   - Friday: **JavaScript, The Good Parts**
     - Overview: Javascript, the Good Parts, Review
-    - Student Feedback Form: 
+    - [Student Feedback Form](https://goo.gl/forms/MGq3LSV8D9PVntVT2)
