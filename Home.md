@@ -13,8 +13,8 @@
 
 #### Week 2
 
-  jQuery, Node, Ajax, Angular, MEAN
-  Ribbon Cutting Monday @ 3:00pm - let's be our best!
+  * jQuery, Node, Ajax, Angular, MEAN
+  * Ribbon Cutting Monday @ 3:00pm - let's be our best!
   
   - Project: _Coming soon..._
 
