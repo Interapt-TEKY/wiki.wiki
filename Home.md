@@ -12,6 +12,12 @@
     - Performance Evaluation
 
 #### Week 2
+
+  jQuery, Node, Ajax, Angular, MEAN
+  Ribbon Cutting Monday @ 3:00pm - let's be our best!
+  
+  - Project: _Coming soon..._
+
   - Monday: **Intro to jQuery**
     - Overview: Intro to jQuery, practice and challenges
     - Ribbon Cutting 3:00pm - 5:00pm
