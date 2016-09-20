@@ -66,4 +66,4 @@ Create a function with two parameters. This function will be passed two strings 
 
 ## Problem 6
 
-Design a while loop that counts from 0 to 20 using the variable num. If num is between 0 and 5 output "Very Low Number" to the console. If it is between 6 and 10 output "Low Number" to the console. If it is between 11-15 output "High Number" to the console. For everything else output "Very High Number" to the console.
+Design a while loop that counts from 0 to 20 using the variable num. If num is between 0 and 5 output "Very Low Number" to the console. If it is between 6 and 10 output "Low Number" to the console. If it is between 11 and 15 output "High Number" to the console. For everything else output "Very High Number" to the console.
