@@ -23,17 +23,17 @@
     - Ribbon Cutting 3:00pm - 5:00pm
 
   - Tuesday: **Bootstrap & Guessing Game**
-    - Overview: Boostrap, portfolio lab, guessing game
+    - Overview: Boostrap, guessing game, project 2 intro
     - Office Hours 5:00pm - 6:00pm
 
   - Wednesday: **Node and AJAX**
     - Overview: Node and AJAX, AJAX practice and challenges
     - Office Hours 5:00pm - 6:00pm
 
-  - Thursday: **Angular and MEAN**
-    - Overview: Intro to Angular, MEAN stack
+  - Thursday: **jQuery Pt. 2**
+    - Overview: jQuery
 
-  - Friday: **JavaScript, The Good Parts**
-    - Overview: Javascript, the Good Parts, Review
+  - Friday: **Deploying to Heroku**
+    - Overview: Heroku
 
     - [Student Feedback Form](https://goo.gl/forms/MGq3LSV8D9PVntVT2)
