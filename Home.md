@@ -16,7 +16,7 @@
   jQuery, Node, Ajax, Angular, MEAN <br>
   Ribbon Cutting Monday @ 3:00pm - let's be our best!
   
-  - Project: _Coming soon..._
+  - Project: [Weatherly](https://github.com/IzaakPrats/teky1-wiki/wiki/Week-3-Project)
 
   - Monday: **Intro to jQuery**
     - Overview: Intro to jQuery, practice, and challenges
