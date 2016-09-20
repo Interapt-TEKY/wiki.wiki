@@ -1,11 +1,28 @@
-# Week 3 Project - Weather App
+# Week 3 Project - Weatherly
 
 ## Introduction
-This week you will be creating an in-browser weather application using jQuery, Bootstrap, AJAX, third party API calls, and Heroku. This weather application will accept a zip code from user input, then display weather information for that location in the browser. There will be a set of specific tasks you are expected to complete by the end of each day, but there will be overflow time on the weekend to catch up. This project will be due the following Monday, September 26th.
+Weatherly is a web app to get the weather for user-defined locations. We'll be using jQuery, Bootstrap, AJAX, third party APIs (Forecast.io and Google Maps API), and Heroku. This weather application will accept a zip code or city and state from user input, then display weather information for that location in a card (examples of cards are below). There will be a set of specific tasks you should be able to complete by the end of each day, but don't worry about getting everything done during the week. This project will be due next Monday, September 26th.
+
+Examples of card design:
+  - [Weather Timeline - Android App](https://play.google.com/store/apps/details?id=com.samruston.weather&hl=en)
+  - [Minimeteo - iOS App](http://thenextweb.com/apple/2012/06/08/minimeteo-a-really-slick-and-minimal-weather-app-for-your-ipad/)
 
 ## Tuesday
-* Create a wireframe for your Weather App page
-* Create the foundation for your Weather App page using HTML/CSS/Bootstrap
-* Design the prompt to allow a user to input their zip code. Think about how you would check to confirm if it is a valid input.
-* Include an example of what the weather information div would look like, even though it will not work yet.
-* Make sure the website has a pleasing layout and design. Remember to focus on scalability as well. What if the user would like to track the weather in more than one area? How would your website be able to handle that functionality?
+Create the layout webpage using fake data for locations and weather. This is just a proof of concept! We'll add functionality tomorrow.
+
+Here is some inspiration. [Weather App Designs](http://www.hongkiat.com/blog/weather-app-design/)<br>
+You can also just google "Weather Apps"! [Google: Weather Apps](https://www.google.com/search?q=weather+app&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjhuOb7oZ7PAhWLJiYKHTREC_0Q_AUICigD&biw=1920&bih=1006)
+
+#### Tasks and requirements
+
+  - Your page should be able to display the following information for more than one location using cards.
+    - Current Temperature
+    - City, State
+    - Max Temp for the day
+    - Min Temp for the day
+    - Rain % for the day
+  - You must take advantage of the Bootstrap's grid layout for your cards.
+  - You should implement a navigation bar that uses Bootstrap.
+  - Bonus
+    - Use Bootstrap's glpyhicons to create a + button for users to, eventually, add additional locations.
+    - Use stock images to display the current weather for a location as the background to the card. If it's sunny, have the be a picture of a clear day. You might need an overlay on the image to make the information readable!
