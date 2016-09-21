@@ -44,7 +44,7 @@ You will need to an API key for _both_ services.
     - Log in
     - Your API key is the "Secret Key"
 
-*WARNING - You must use `dataType: jsonp` or you will get a CORS error and your request will not go through.*
+**WARNING - You must use `dataType: jsonp` or you will get a CORS error and your request will not go through.**
 
 #### Tasks and Requirements
 
