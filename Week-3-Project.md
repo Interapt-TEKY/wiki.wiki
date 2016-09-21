@@ -31,7 +31,7 @@ You can also just google "Weather Apps"! [Google: Weather Apps](https://www.goog
 Implement API calls to dynamically assign weather information for the areas listed on the cards you made Tuesday. This is the beginning of adding functionality to the page layout you designed yesterday.
 
 #### Tasks and Requirements
-  -Your page should call for information from the [Dark Sky API](https://darksky.net/dev/) and the [Google Geocoding API](https://developers.google.com/maps/documentation/geocoding/start) using AJAX and jSON. You should be able to pull the following information from these APIs
+  - Your page should call for information from the [Dark Sky API](https://darksky.net/dev/) and the [Google Geocoding API](https://developers.google.com/maps/documentation/geocoding/start) using AJAX and jSON. You should be able to pull the following information from these APIs
     - Longitude and Latitude of the entered Zip Code
     - The current weather state description
     - The current temperature
