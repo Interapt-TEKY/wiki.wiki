@@ -48,7 +48,7 @@ You will need to an API key for _both_ services.
 
   - Allow users to input a zipcode.
   - Access the [Google Geocoding API](https://developers.google.com/maps/documentation/geocoding/start) to convert a zip code into latitude and longitude.
-  - Access the [Dark Sky API](https://darksky.net/dev/) to get current weather information. Display this information on the ard.
+  - Access the [Dark Sky API](https://darksky.net/dev/) to get current weather information.
   - Add and remove weather cards using AJAX.
   - Bonus
     - Allow users to input zipcodes, addresses, cities, and other valid forms of location.
