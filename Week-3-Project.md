@@ -38,3 +38,6 @@ Implement API calls to dynamically assign weather information for the areas list
     - A summary of the current weather state
     - The daily high and low temperatures
     - The chance of precipitation for the day
+  - Take advantage of the weather state description information to change the background on your cards based on the current weather conditions
+  - Bonus
+    - Parse the entered zip code through the Google Geocoding API and have it displayed as the City and State instead
