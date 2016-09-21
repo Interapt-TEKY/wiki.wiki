@@ -30,7 +30,7 @@ You can also just google "Weather Apps"! [Google: Weather Apps](https://www.goog
 ## Wednesday
 Making it work! Using the Google Geocoding API and the Dark Sky API we should be able to allow a user to input a zip code and get the current weather data.
 
-You will need to get API keys for _both_ services.
+You will need to an API key for _both_ services.
   - [Google Geocoding API Key](https://developers.google.com/maps/documentation/geocoding/start)
     - Click on "Get A Key"
     - Select "Create a new Project"
