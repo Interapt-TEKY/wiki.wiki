@@ -17,7 +17,6 @@
   Ribbon Cutting Monday @ 3:00pm - let's be our best!
   
   - Project: [Weatherly](https://github.com/IzaakPrats/teky1-wiki/wiki/Week-3-Project)
-
   - Monday: **Intro to jQuery**
     - Overview: Intro to jQuery, practice, and challenges
     - Ribbon Cutting 3:00pm - 5:00pm
