@@ -28,3 +28,13 @@ You can also just google "Weather Apps"! [Google: Weather Apps](https://www.goog
     - Use stock images to display the current weather for a location as the background to the card. If it's sunny, have the be a picture of a clear day. You might need an overlay on the image to make the information readable!
 
 ## Wednesday
+Implement API calls to dynamically assign weather information for the areas listed on the cards you made Tuesday. This is the beginning of adding functionality to the page layout you designed yesterday.
+
+#### Tasks and Requirements
+  -Your page should call for information from the [Dark Sky API](https://darksky.net/dev/) and the [Google Geocoding API](https://developers.google.com/maps/documentation/geocoding/start) using AJAX and jSON. You should be able to pull the following information from these APIs
+    - Longitude and Latitude of the entered Zip Code
+    - The current weather state description
+    - The current temperature
+    - A summary of the current weather state
+    - The daily high and low temperatures
+    - The chance of precipitation for the day
