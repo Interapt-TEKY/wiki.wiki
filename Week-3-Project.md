@@ -13,7 +13,7 @@ Create the layout webpage using fake data for locations and weather. This is jus
 Here is some inspiration. [Weather App Designs](http://www.hongkiat.com/blog/weather-app-design/)<br>
 You can also just google "Weather Apps"! [Google: Weather Apps](https://www.google.com/search?q=weather+app&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjhuOb7oZ7PAhWLJiYKHTREC_0Q_AUICigD&biw=1920&bih=1006)
 
-#### Tasks and requirements
+#### Tasks and Requirements
 
   - Your page should be able to display the following information for more than one location using cards.
     - Current Temperature
@@ -26,3 +26,5 @@ You can also just google "Weather Apps"! [Google: Weather Apps](https://www.goog
   - Bonus
     - Use Bootstrap's glpyhicons to create a + button for users to, eventually, add additional locations.
     - Use stock images to display the current weather for a location as the background to the card. If it's sunny, have the be a picture of a clear day. You might need an overlay on the image to make the information readable!
+
+## Wednesday
