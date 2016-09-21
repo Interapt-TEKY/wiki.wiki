@@ -26,14 +26,14 @@
     - Overview: Boostrap, guessing game, project 2 intro
     - Office Hours 5:00pm - 6:00pm
 
-  - Wednesday: **Node and AJAX**
-    - Overview: Node and AJAX, AJAX practice and challenges
+  - Wednesday: **AJAX**
+    - Overview: AJAX, AJAX practice and challenges
     - Office Hours 5:00pm - 6:00pm
 
   - Thursday: **jQuery Pt. 2**
     - Overview: jQuery
 
-  - Friday: **Deploying to Heroku**
-    - Overview: Heroku
+  - Friday: **Deploying to Github Pages**
+    - Overview: Deployment, Github Pages
 
     - [Student Feedback Form](https://goo.gl/forms/MGq3LSV8D9PVntVT2)
