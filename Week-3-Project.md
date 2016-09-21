@@ -28,16 +28,28 @@ You can also just google "Weather Apps"! [Google: Weather Apps](https://www.goog
     - Use stock images to display the current weather for a location as the background to the card. If it's sunny, have the be a picture of a clear day. You might need an overlay on the image to make the information readable!
 
 ## Wednesday
-Implement API calls to dynamically assign weather information for the areas listed on the cards you made Tuesday. This is the beginning of adding functionality to the page layout you designed yesterday.
+Making it work! Using the Google Geocoding API and the Dark Sky API we should be able to allow a user to input a zip code and get the current weather data.
+
+You will need to get API keys for _both_ services.
+  - [Google Geocoding API Key](https://developers.google.com/maps/documentation/geocoding/start)
+    - Click on "Get A Key"
+    - Select "Create a new Project"
+    - Enter a new project name
+    - Click "Create and Enable API"
+    - Your API key is in the grey box.
+
+  - [Dark Sky API](https://darksky.net/dev/)
+    - Click "Sign Up"
+    - Register and confirm your email.
+    - Log in
+    - Your API key is the "Secret Key"
 
 #### Tasks and Requirements
-  - Your page should call for information from the [Dark Sky API](https://darksky.net/dev/) and the [Google Geocoding API](https://developers.google.com/maps/documentation/geocoding/start) using AJAX and jSON. You should be able to pull the following information from these APIs
-    - Longitude and Latitude of the entered Zip Code
-    - The current weather state description
-    - The current temperature
-    - A summary of the current weather state
-    - The daily high and low temperatures
-    - The chance of precipitation for the day
-  - Take advantage of the weather state description information to change the background on your cards based on the current weather conditions
+
+  - Allow users to input a zipcode.
+  - Access the [Google Geocoding API](https://developers.google.com/maps/documentation/geocoding/start) to convert a zip code into latitude and longitude.
+  - Access the [Dark Sky API](https://darksky.net/dev/) to get current weather information. Display this information on the ard.
+  - Add and remove weather cards using AJAX.
   - Bonus
-    - Parse the entered zip code through the Google Geocoding API and have it displayed as the City and State instead
+    - Allow users to input zipcodes, addresses, cities, and other valid forms of location.
+    - Allow users to click on the card to display weekly weather data instead of current.
