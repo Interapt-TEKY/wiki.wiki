@@ -53,3 +53,4 @@ You will need to an API key for _both_ services.
   - Bonus
     - Allow users to input zipcodes, addresses, cities, and other valid forms of location.
     - Allow users to click on the card to display weekly weather data instead of current.
+    - Create a card flipping animation.
