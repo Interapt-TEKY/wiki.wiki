@@ -29,6 +29,8 @@
   - Wednesday: **AJAX**
     - Overview: AJAX, AJAX practice and challenges
     - Office Hours 5:00pm - 6:00pm
+    - Grit Scale: https://goo.gl/forms/xHm3uxmMGwEqX7652
+    - WPM Form: https://goo.gl/forms/WFvZAlKjPorVSGR12
 
   - Thursday: **jQuery Pt. 2**
     - Overview: jQuery
