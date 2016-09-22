@@ -56,3 +56,13 @@ You will need to an API key for _both_ services.
     - Allow users to input zipcodes, addresses, cities, and other valid forms of location.
     - Allow users to click on the card to display weekly weather data instead of current.
     - Create a card flipping animation.
+
+## Thursday
+Expanding on our app. We're going to implement responsive design. We can test our code by using the Chrome developer tools and changing the size of the view port.
+
+What if we wanted to share our new project with friends and family? Let's implement a Facebook share button too. :)
+
+#### Tasks and Requirements
+  - When viewing Weatherly on a mobile device, tablet, or a computer with a small screen, it should still look great. 
+  - On a mobile device, each card should fill up the entire screen. A user should be able to vertically scroll through them.
+  - Add a Facebook share button to the nav bar that users can click to share the "website" with their friends and family.
