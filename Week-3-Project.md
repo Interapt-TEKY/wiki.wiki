@@ -66,3 +66,5 @@ What if we wanted to share our new project with friends and family? Let's implem
   - When viewing Weatherly on a mobile device, tablet, or a computer with a small screen, it should still look great. 
   - On a mobile device, each card should fill up the entire screen. A user should be able to vertically scroll through them.
   - Add a Facebook share button to the nav bar that users can click to share the "website" with their friends and family.
+  - Bonus
+    - When we leave our site and come back, our locations are gone. See if you can figure out how to keep our locations even if we close the website and open it back up. 
