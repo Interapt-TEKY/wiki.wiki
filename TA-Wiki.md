@@ -3,7 +3,8 @@
 ## Android Track
 
 ### Java 151
-  This is an introduction to Java.
+
+  [Java 152 Lab Repo](https://github.com/ElevenfiftyAcademy/Java-152-PrimerLab)
 
   - **Resources**
     - [TutorialsPoint](http://www.tutorialspoint.com/java/)
@@ -20,7 +21,7 @@
 ## iOS Track
 ### Swift 151
 
-  This is an introduction to Swift 3.
+  [Swift 152 Lab Repo](https://github.com/ElevenfiftyAcademy/iOS-152-SwiftPrimerLab)
 
   **Warning: When looking for resources online, be careful that the version is in Swift 3.0**
 
