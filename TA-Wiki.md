@@ -1,38 +1,35 @@
 * [Status Report Template](https://docs.google.com/a/interapthq.com/document/d/1ZMGlOyJGsbSNlTZphLlZSRqJiPTaWdZo75_DFu9rw3k/edit?usp=sharing)
 
-# Android Track
+## Android Track
 
-  ## Java 151
-    This is an introduction to Java.
+### Java 151
+  This is an introduction to Java.
+  #### Resources
+    - [TutorialsPoint](http://www.tutorialspoint.com/java/)
+    - [StackOverflow](https://www.stackoverflow.com)
+  #### Tutorials
+    - [Udemy](https://www.udemy.com/java-tutorial/)
+    - [Codecademy](https://www.codecademy.com/learn/learn-java)
+    - [Introduction to Programming in Java - MIT](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-092-introduction-to-programming-in-java-january-iap-2010/)
 
-    #### Resources
-      - [TutorialsPoint](http://www.tutorialspoint.com/java/)
-      - [StackOverflow](https://www.stackoverflow.com)
+### Android 201
 
-    #### Tutorials
-      - [Udemy](https://www.udemy.com/java-tutorial/)
-      - [Codecademy](https://www.codecademy.com/learn/learn-java)
-      - [Introduction to Programming in Java - MIT](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-092-introduction-to-programming-in-java-january-iap-2010/)
+### Android 301
 
-  ## Android 201
+## iOS Track
+### Swift 151
+  This is an introduction to Swift 3.
 
-  ## Android 301
+  **Warning: When looking for resources online, be careful that the version is in Swift 3.0**
 
-# iOS Track
+  #### Resources
+    - [The Swift Programming Language - Apple](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/TheBasics.html#//apple_ref/doc/uid/TP40014097-CH5-ID309)
+    - [Ray Wenderlich](https://www.raywenderlich.com/)
 
-  ## Swift 151
-    This is an introduction to Swift 3.
+   #### Tutorials
+    - [A Swift Tutorial - Apple](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/GuidedTour.html)
+    - [Book + Exercise Platform ($10) - WeHeartSwift](https://www.weheartswift.com/swift-programming-scratch-100-exercises/)
 
-    **Warning: When looking for resources online, be careful that the version is in Swift 3.0**
+## iOS 201
 
-    #### Resources
-      - [The Swift Programming Language - Apple](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/TheBasics.html#//apple_ref/doc/uid/TP40014097-CH5-ID309)
-      - [Ray Wenderlich](https://www.raywenderlich.com/)
-
-    #### Tutorials
-      - [A Swift Tutorial - Apple](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/GuidedTour.html)
-      - [Book + Exercise Platform ($10) - WeHeartSwift](https://www.weheartswift.com/swift-programming-scratch-100-exercises/)
-
-  ## iOS 201
-
-  ## iOS 301
+## iOS 301
