@@ -5,10 +5,10 @@
 ### Java 151
   This is an introduction to Java.
 
-  - #### Resources
+  - **Resources**
     - [TutorialsPoint](http://www.tutorialspoint.com/java/)
     - [StackOverflow](https://www.stackoverflow.com)
-  - #### Tutorials
+  - **Tutorials**
     - [Udemy](https://www.udemy.com/java-tutorial/)
     - [Codecademy](https://www.codecademy.com/learn/learn-java)
     - [Introduction to Programming in Java - MIT](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-092-introduction-to-programming-in-java-january-iap-2010/)
@@ -23,11 +23,11 @@
   This is an introduction to Swift 3.
   **Warning: When looking for resources online, be careful that the version is in Swift 3.0**
 
-  - #### Resources
+  - **Resources**
     - [The Swift Programming Language - Apple](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/TheBasics.html#//apple_ref/doc/uid/TP40014097-CH5-ID309)
     - [Ray Wenderlich](https://www.raywenderlich.com/)
 
-   - #### Tutorials
+   - **Tutorials**
     - [A Swift Tutorial - Apple](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/GuidedTour.html)
     - [Book + Exercise Platform ($10) - WeHeartSwift](https://www.weheartswift.com/swift-programming-scratch-100-exercises/)
 
