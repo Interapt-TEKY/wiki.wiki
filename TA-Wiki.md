@@ -21,6 +21,7 @@
 ### Swift 151
 
   This is an introduction to Swift 3.
+
   **Warning: When looking for resources online, be careful that the version is in Swift 3.0**
 
   - **Resources**
