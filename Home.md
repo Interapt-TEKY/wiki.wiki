@@ -13,7 +13,7 @@
 
 #### Week 2
 
-  jQuery, Node, Ajax, Angular, MEAN <br>
+  jQuery, Bootstrap, AJAX, APIs <br>
   Ribbon Cutting Monday @ 3:00pm
   
   **Project:** [Weatherly](https://github.com/IzaakPrats/teky1-wiki/wiki/Week-3-Project)
