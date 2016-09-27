@@ -52,12 +52,8 @@
 
 **Tasks + Requirements - Due Friday by 5:00pm**
 
+  [Javascript 152 Lab Projects](https://github.com/IzaakPrats/teky1-wiki/wiki/Javascript-152-Lab-Week-Projects)
   Complete the Fix the Code and pick one project to complete.
-
-  - [Fix the Code](www.google.com)
-  - [Project1](www.google.com)
-  - [Project2](www.google.com)
-  - [Project3](www.google.com)
 
 **Turn-in Process**
 
