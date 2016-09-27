@@ -51,8 +51,10 @@
 
 
 **Tasks + Requirements - Due Friday by 5:00pm**
+
+  Complete the Fix the Code and pick one project to complete.
+
   - [Fix the Code](www.google.com)
-  - Pick one of the following projects
   - [Project1](www.google.com)
   - [Project2](www.google.com)
   - [Project3](www.google.com)
