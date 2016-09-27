@@ -24,9 +24,6 @@ Create a good looking page that lets a user play a guessing game by entering the
 - Only one character should be allowed to be entered into any field
 - Add a ShareThis button to share the page
 - Publish the page in a folder on GitHub pages, and link to it from a home page on GitHub pages
-- Bonus
-  - Turn the application into an Android app with Cordova
-  - If creating a Cordova app, you&#39;ll need to download jQuery and Bootstrap locally and not use the external links
 
 ## Screen Shots – for reference only, the screens don&#39;t have to look exactly like these
 
