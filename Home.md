@@ -37,6 +37,8 @@
 
 #### Week 3
 
-  Lab week! This is your time to shine. You'll have free time to work on your tasks for the week. You can even pick your own project. We'll be hosting some workshops throughout the week as reiterative sessions. Feel free to attend these if you need the help. If you're not sure if you should go, you should probably go.
+  Lab week! This is your time to shine. You'll have free time to work on your tasks for the week. You can even pick your own project.
+
+  We'll be hosting some workshops throughout the week as reiterative sessions. Feel free to attend these if you need the help. If you're not sure if you should go, you should probably go.
 
   **Requirements**
