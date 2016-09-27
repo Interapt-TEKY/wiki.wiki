@@ -1,5 +1,3 @@
-# JavaScript Lab Adventures
-
 # Broken Code Project
 
 ## Requirements
