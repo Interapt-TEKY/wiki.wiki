@@ -23,7 +23,7 @@
 
   [Swift 152 Lab Repo](https://github.com/ElevenfiftyAcademy/iOS-152-SwiftPrimerLab)
 
-  **Warning: When looking for resources online, be careful that the version is in Swift 3.0**
+  **Warning: When looking for resources online, be careful that it is Swift 3.0 and not a previous version**
 
   - **Resources**
     - [The Swift Programming Language - Apple](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/TheBasics.html#//apple_ref/doc/uid/TP40014097-CH5-ID309)
