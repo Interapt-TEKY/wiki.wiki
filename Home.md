@@ -52,4 +52,4 @@
 
   **Turn-in Process**
 
-  Find your name on [this spreadsheet](https://goo.gl/forms/BqtcIgQq8NLxQp6X2) and paste in a link to your Github repo containing your Fix the Code and your project.
+  Add your name on [this spreadsheet](https://goo.gl/forms/BqtcIgQq8NLxQp6X2) and paste a link to your Github repo containing your Fix the Code and your project.
