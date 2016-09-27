@@ -49,6 +49,7 @@
   - macOS Fundamentals, Thursday 10:00am
   - How to Google, Thursday 1:00pm
 
+
   **Tasks + Requirements - Due Friday by 5:00pm**
   - [Fix the Code](www.google.com)
   - Pick one of the following projects
