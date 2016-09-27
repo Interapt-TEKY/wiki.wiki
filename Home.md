@@ -42,16 +42,13 @@
   We'll be hosting some workshops throughout the week as reiterative sessions. Feel free to attend these if you need the help. If you're not sure if you should go, you should probably go.
 
   **Workshops**
-
   - Functions, Tuesday 10:00am
   - Objects, Tuesday 1:00pm
   - macOS Fundamentals, Wednesday 10:00am
   - How to Google, Wednesday 1:00pm
   - macOS Fundamentals, Thursday 10:00am
   - How to Google, Thursday 1:00pm
-
   **Tasks + Requirements - Due Friday by 5:00pm**
-
   - [Fix the Code](www.google.com)
   - Pick one of the following projects
   - [Project1](www.google.com)
