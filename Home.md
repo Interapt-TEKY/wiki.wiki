@@ -1,3 +1,6 @@
+#### Resources
+  - [Gold Badge Rubric](https://drive.google.com/open?id=1ZR2HaOsMY9qo_uzLB0dt_da9e5doZ-_Sx9MI4fvS_wM)
+
 #### Week 1
   - Monday: **Intro to HTML / CSS**
     - Overview: HTML, CSS, DOM
