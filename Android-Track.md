@@ -1,6 +1,6 @@
 ## Java 151 ##
 
-  #### Monday ####
+#### Monday ####
 
 ## Java 152
 
