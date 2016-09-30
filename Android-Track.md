@@ -1,7 +1,7 @@
-## Java 151
+## Java 151 ##
 
-  ### Monday
-
+  ### Monday ###
+ 
   ### Tuesday
 
   ### Wednesday
