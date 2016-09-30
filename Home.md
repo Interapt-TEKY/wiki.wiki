@@ -61,4 +61,5 @@
 
 **Turn-in Process**
 
-  Add your name on [this spreadsheet](https://docs.google.com/a/interapthq.com/spreadsheets/d/1qdPAT8q6Jpiax5l-3v6HVWzxVkZTAJKXz_SwjKRVOj8/edit?usp=sharing) and paste a link to your Github repo containing your Fix the Code and your project.
+  Please submit a link to your Github page with table to contents for your projects with [this form](https://goo.gl/forms/2Mbx9BRH6twNCepd2).
+
