@@ -7,6 +7,6 @@
     - [Ray Wenderlich](https://www.raywenderlich.com/)
   - **Tutorials**
     - [A Swift Tutorial - Apple](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/GuidedTour.html)
-    - [Book + Exercise Platform ($10) - WeHeartSwift](https://www.weheartswift.com/swift-programming-scratch-100-exercises/)
+    - [Swift Book + Exercise Platform ($10) - WeHeartSwift](https://www.weheartswift.com/swift-programming-scratch-100-exercises/)
 
 ## Swift 151
