@@ -61,7 +61,7 @@
 
 **Turn-in Process**
 
-  Please submit a link to your Github page with table to contents for your projects with this form.
+  Please submit a link to your Github page with a table of contents for your projects with this form.
 
   [Week 3 Project Submittal Form](https://goo.gl/forms/obtBoZqW3af49yVA2).
 
