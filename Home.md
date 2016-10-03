@@ -1,7 +1,7 @@
-### Resources
+## Resources
   - [Gold Badge Rubric](https://drive.google.com/open?id=1ZR2HaOsMY9qo_uzLB0dt_da9e5doZ-_Sx9MI4fvS_wM)
 
-### Week 1
+## Week 1
   - Monday: **Intro to HTML / CSS**
     - Overview: HTML, CSS, DOM
   - Tuesday: **Intro to JavaScript**
@@ -14,7 +14,7 @@
     - Overview: OOP, Review, Knowledge Check
     - Performance Evaluation
 
-### Week 2
+## Week 2
 
   jQuery, Bootstrap, AJAX, APIs <br>
   Ribbon Cutting Monday @ 3:00pm
@@ -38,7 +38,7 @@
     - Overview: Deployment, Github Pages
     - [Student Feedback Form](https://goo.gl/forms/MGq3LSV8D9PVntVT2)
 
-### Week 3
+## Week 3
 
   Lab week! This is your time to shine. You'll have free time to work on your tasks for the week. You can even pick your own project.
 
@@ -65,7 +65,7 @@
 
   [Week 3 Project Submittal Form](https://goo.gl/forms/obtBoZqW3af49yVA2).
 
-### Week 4
+## Week 4
 
   Android and iOS Tracks have separate wikis. Look for them in the side bar 🙂
 
