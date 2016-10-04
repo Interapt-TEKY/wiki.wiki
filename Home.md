@@ -1,3 +1,7 @@
+## Current Week - Week 4
+
+  Android and iOS Tracks have separate wikis. Look for them in the side bar 🙂
+
 ## Resources
   - [Gold Badge Rubric](https://drive.google.com/open?id=1ZR2HaOsMY9qo_uzLB0dt_da9e5doZ-_Sx9MI4fvS_wM)
 
@@ -64,7 +68,3 @@
   Please submit a link to your Github page with a table of contents for your projects with this form.
 
   [Week 3 Project Submittal Form](https://goo.gl/forms/obtBoZqW3af49yVA2).
-
-## Week 4
-
-  Android and iOS Tracks have separate wikis. Look for them in the side bar 🙂
