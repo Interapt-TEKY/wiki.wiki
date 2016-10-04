@@ -12,7 +12,7 @@ Introduction to Java
     - HW: CodingBat - Try other sections :)
   - Friday: **Assessment, Polymorphism, Inheritance**
     - HW: CodingBat - Go as far as possible!
-    - Assessment: Google Form, 10 Questions, 30 Minutes
+    - Assessment: Google Form, 10 questions, 30 minutes
     - [Feedback Form](https://goo.gl/forms/gS78kJZ5NA7bbVv13)
 
 ## Resources
