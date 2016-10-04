@@ -1,5 +1,3 @@
-# Week 3 Project - Weatherly
-
 ## Introduction
 Weatherly is a web app to get the weather for user-defined locations. We'll be using jQuery, Bootstrap, AJAX, third party APIs (Forecast.io and Google Maps API), and Heroku. This weather application will accept a zip code or city and state from user input, then display weather information for that location in a card (examples of cards are below). There will be a set of specific tasks you should be able to complete by the end of each day, but don't worry about getting everything done during the week. This project will be due next Monday, September 26th.
 
