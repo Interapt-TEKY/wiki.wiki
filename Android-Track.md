@@ -9,9 +9,9 @@ Introduction to Java
   - Wednesday: **Control Flow, Logic, Collections**
     - HW: CodingBat - Warm Up 2, Array 1
   - Thursday: **Hashtables, Functions**
-    - HW: CodingBat - Keep going!
+    - HW: CodingBat - Try other sections :)
   - Friday: **Polymorphism, Inheritance**
-    - HW: CodingBat - Keep going!
+    - HW: CodingBat - Go as far as possible!
 
 ## Resources
  - **Practice / Homework**
