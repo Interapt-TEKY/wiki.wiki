@@ -2,6 +2,9 @@
 
 Introduction to Swift. 
 
+[Swift Exercises](https://github.com/IzaakPrats/teky-swift-exercises/wiki)  
+**Completion of the homework will be on a honor system until further notice.**
+
   - Monday: **Playgrounds, Data Types**
   - Tuesday: **Strings, Operators, Collections**
     - HW: Swift Exercises - Sections 1, 2, 3, 5, 6, 11
