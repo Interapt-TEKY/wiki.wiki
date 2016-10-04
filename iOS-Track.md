@@ -11,7 +11,7 @@ Introduction to Swift.
     - HW: Swift Exercises - Sections 8, 10
   - Friday: **Assessment, Closures, Protocols**
     - HW: Swift Exercises - Section 9
-    - Assessment: Google Form, 10 Questions
+    - Assessment: Google Form, 10 questions, 30 minutes
     - [Feedback Form](https://goo.gl/forms/gS78kJZ5NA7bbVv13)
 
 ## Resources
