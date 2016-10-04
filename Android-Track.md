@@ -1,19 +1,24 @@
+## Current Week - Java 151
+  
+Introduction to Java
+
+  - Monday: **Syntax, DataTypes**
+    - HW: CodingBat - Warm Up 1, String 1
+  - Tuesday: **Arithmetic, Variables**
+    - HW: CodingBat - Logic 1, Warm Up 2
+  - Wednesday: **Control Flow, Logic, Collections**
+    - HW: CodingBat - Warm Up 2, Array 1
+  - Thursday: **Hashtables, Functions**
+    - HW: CodingBat - Keep going!
+  - Friday: **Polymorphism, Inheritance**
+    - HW: CodingBat - Keep going!
+
 ## Resources
+ - **Practice / Homework**
+    - [CodingBat](http://codingbat.com/java)
  - **Resources**
     - [TutorialsPoint](http://www.tutorialspoint.com/java/)
     - [StackOverflow](https://www.stackoverflow.com)
  - **Tutorials**
     - [Codecademy](https://www.codecademy.com/learn/learn-java)
     - [Introduction to Programming in Java - MIT](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-092-introduction-to-programming-in-java-january-iap-2010/)
-
-## Java 151
-
-#### Homework
-
-[CodingBat](http://codingbat.com/java)
-
-  - Monday: **Syntax & Data Types** 
-    - Homework
-       - Codingbat Warm-Up 1
-       - Codingbat Warm-Up 2
-  - Tuesday: **Arithmetic & **
