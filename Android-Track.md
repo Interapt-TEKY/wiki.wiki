@@ -14,6 +14,7 @@ Introduction to Java
     - HW: CodingBat - Go as far as possible!
     - Assessment: Google Form, 10 Questions, 30 Minutes
     - [Feedback Form](https://goo.gl/forms/gS78kJZ5NA7bbVv13)
+
 ## Resources
  - **Practice / Homework**
     - [CodingBat](http://codingbat.com/java)
