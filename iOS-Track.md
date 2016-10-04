@@ -2,10 +2,7 @@
 
 Introduction to Swift. 
 
-**No homework Monday.**
-
   - Monday: **Playgrounds, Data Types**
-    - HW: None
   - Tuesday: **Strings, Operators, Collections**
     - HW: Swift Exercises - Sections 1, 2, 3, 5, 6, 11
   - Wednesday: **Control Flow, Optionals, Functions**
