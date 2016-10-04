@@ -1,5 +1,9 @@
 ## Current Week - Swift 151
 
+Introduction to Swift. 
+
+**No homework Monday.**
+
   - Monday: **Playgrounds, Data Types**
     - HW: None
   - Tuesday: **Strings, Operators, Collections**
