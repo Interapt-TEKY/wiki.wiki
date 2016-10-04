@@ -70,4 +70,3 @@
   Android and iOS Tracks have separate wikis. Look for them in the side bar 🙂
 
   [Maply Revision Form](https://goo.gl/forms/cuNBEezSemSz06VC2)
-  ![Goldbadges](https://github.com/IzaakPrats/teky1-wiki/master/Goldbadges.pdf)
