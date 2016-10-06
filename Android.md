@@ -26,3 +26,35 @@ Introduction to Java
  - **Tutorials**
     - [Codecademy](https://www.codecademy.com/learn/learn-java)
     - [Introduction to Programming in Java - MIT](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-092-introduction-to-programming-in-java-january-iap-2010/)
+
+## Android 201 
+
+  - Monday: **ElevenIntro**
+  - Tuesday: **ElevenNote 1 - 4**
+  - Wednesday: **ElevenNote 5 - 7, ElevenMap 1**
+  - Thursday: **ElevenMap 2 - 5**
+  - Friday: **ElevenMap Finish**
+
+## Android 202
+
+  - Monday: **Todo App: Creation**
+  - Tuesday: **Todo App: Add, Complete, Delete, Save**
+  - Wednesday: **Todo App: Grouping**
+  - Thursday: **Todo App: Challenges**
+  - Friday: **Todo App: Challenges**
+
+## Android 301 
+
+  - Monday: **ElevenBudget: Design, REST Engine**
+  - Tuesday: **ElevenBudget: Libraries**
+  - Wednesday: **ElevenBudget: Best Practices, Persistence, Views**
+  - Thursday: **ElevenDraw: Animations, UI**
+  - Friday: **ElevenDraw: Finish**
+
+## Android 302
+
+  - Monday: **PeopleMon**
+  - Tuesday: **PeopleMon**
+  - Wednesday: **PeopleMon**
+  - Thursday: **PeopleMon: Challenges**
+  - Friday: **PeopleMon: Challenges**
