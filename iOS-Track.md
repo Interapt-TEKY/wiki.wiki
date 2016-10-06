@@ -25,7 +25,8 @@ Introduction to Swift.
     - [Swift Exercises](https://github.com/IzaakPrats/teky-swift-exercises/wiki)
   - **Resources**
     - [The Swift Programming Language - Apple](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/TheBasics.html#//apple_ref/doc/uid/TP40014097-CH5-ID309)
-    - [Ray Wenderlich](https://www.raywenderlich.com/)
+    - [Ray Wenderlich - Swift](https://www.raywenderlich.com/category/swift)
+    - [Ray Wenderlich - Swift Cheatsheet](https://koenig-media.raywenderlich.com/uploads/2014/06/RW-Swift-Cheatsheet-0_7.pdf)
   - **Tutorials**
     - [A Swift Tutorial - Apple](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/GuidedTour.html)
     - [Swift Book + Exercise Platform ($10) - WeHeartSwift](https://www.weheartswift.com/swift-programming-scratch-100-exercises/)
