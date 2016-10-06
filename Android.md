@@ -1,6 +1,6 @@
 ## Current Week - Java 151
   
-Introduction to Java'
+Introduction to Java
 
 [CodingBat](http://codingbat.com/java)
 
