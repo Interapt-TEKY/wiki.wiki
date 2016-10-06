@@ -30,3 +30,43 @@ Introduction to Swift.
   - **Tutorials**
     - [A Swift Tutorial - Apple](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/GuidedTour.html)
     - [Swift Book + Exercise Platform ($10) - WeHeartSwift](https://www.weheartswift.com/swift-programming-scratch-100-exercises/)
+
+## Swift 152
+
+  - Monday: **Knowledge Refresh**
+  - Tuesday: **Project 1**
+  - Wednesday: **Project 2**
+  - Thursday: **Project 2**
+  - Friday: **Project 2 Finish, Assessment**
+
+## iOS 201
+
+  - Monday: **Intro to iOS**
+  - Tuesday: **ElevenNote**
+  - Wednesday: **ElevenNote: Finish, ElevenMap**
+  - Thursday: **ElevenMap**
+  - Friday: **ElevenMap: Finish, Assessment**
+
+## iOS 202
+
+  - Monday: **Todo App: TableView, Add/Edit Items**
+  - Tuesday: **Todo App: Delete/Complete Items, Persistence**
+  - Wednesday: **Todo App: Groups**
+  - Thursday: **Todo App: Challenges**
+  - Friday: **Todo App: Challenges, Assessment**
+
+## iOS 301
+
+  - Monday: **ElevenBudget**
+  - Tuesday: **ElevenBudget**
+  - Wednesday: **ElevenBudget: Finish, ElevenWeather**
+  - Thursday: **ElevenWeather: Finish, Apple Watch App**
+  - Friday: **App Watch App: Finish, Assessment**
+
+## iOS 302
+
+  - Monday: **PeopleMon**
+  - Tuesday: **PeopleMon**
+  - Wednesday: **PeopleMon**
+  - Thursday: **PeopleMon: Challenges**
+  - Friday: **PeopleMon: Challenges, Assessment**
