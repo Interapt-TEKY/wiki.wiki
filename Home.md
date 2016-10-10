@@ -1,6 +1,13 @@
-## Current Week - Week 4
+## Current Week - Week 5
 
-  Android and iOS Tracks have separate wikis. Look for them in the side bar 🙂
+**Java 152 + Swift 152 Project Rubric**
+
+  - Each base project is worth 20%.
+  - Each bronze challenge is worth 1/3 of 20%.
+  - Each silver challenge is worth 1/3 of 10%.
+  - Each gold challenge is worth 1/3 of 10%.
+
+Another way to think about this is that for each project, completing the base project and the bronze challenge gets you 80% (enough for the Red Badge) for that project. Then, the silver challenge will get you an additional 10%. The gold challenge will get you an another 10%. We will then average your grades for the projects. 
 
 ## Resources
   - [Gold Badge Rubric](https://drive.google.com/open?id=1ZR2HaOsMY9qo_uzLB0dt_da9e5doZ-_Sx9MI4fvS_wM)
@@ -68,3 +75,7 @@
   Please submit a link to your Github page with a table of contents for your projects with this form.
 
   [Week 3 Project Submittal Form](https://goo.gl/forms/obtBoZqW3af49yVA2).
+
+## Week 4
+
+  Android and iOS Tracks have separate wikis. Look for them in the side bar 🙂
