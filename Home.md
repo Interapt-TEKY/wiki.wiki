@@ -1,13 +1,13 @@
 ## Current Week - Week 5
 
-**Java 152 + Swift 152 Project Rubric**
+### Java 152 + Swift 152 Project Rubric
+
+**This rubric totals to 120%**. We discussed this in class and determined that having a total greater than 100% would be beneficial because a student will only need to complete **three** of the silver or gold challenges instead of all six. 
 
   - Each base project is worth 20%.
   - Each bronze challenge is worth 1/3 of 20%.
-  - Each silver challenge is worth 1/3 of 10%.
-  - Each gold challenge is worth 1/3 of 10%.
-
-Another way to think about this is that for each project, completing the base project and the bronze challenge gets you 80% (enough for the Red Badge) for that project. Then, the silver challenge will get you an additional 10%. The gold challenge will get you an another 10%. We will then average your grades for the projects. 
+  - Each silver challenge is worth 1/3 of 20%.
+  - Each gold challenge is worth 1/3 of 20%.
 
 ## Resources
   - [Gold Badge Rubric](https://drive.google.com/open?id=1ZR2HaOsMY9qo_uzLB0dt_da9e5doZ-_Sx9MI4fvS_wM)
