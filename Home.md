@@ -2,7 +2,7 @@
 
 ### Java 152 + Swift 152 Project Rubric
 
-**This rubric totals to 120%**. We discussed this in class and determined that having a total greater than 100% would be beneficial because a student will only need to complete **three** of the silver or gold challenges instead of all six. 
+**This rubric totals to 120%**. We discussed this in class and determined that having a total greater than 100% would be beneficial because a student will only need to complete **three of the silver or gold challenges** instead of all six. 
 
   - Each base project is worth 20%.
   - Each bronze challenge is worth 1/3 of 20%.
