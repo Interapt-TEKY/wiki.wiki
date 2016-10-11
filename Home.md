@@ -3,7 +3,7 @@
 ### Java 152 + Swift 152 Project Rubric
 
 - [Java 152 Projects Details](https://drive.google.com/open?id=0B6unDEKWCZhvYWJsQ1FyaUZ4SXc)
-- [Swift 152 Projects Detaials](https://drive.google.com/open?id=0B6unDEKWCZhvaGpreDdfdXdqWXM)
+- [Swift 152 Projects Details](https://drive.google.com/open?id=0B6unDEKWCZhvaGpreDdfdXdqWXM)
 
 **This rubric totals to 120%**. We discussed this in class and determined that having a total greater than 100% would be beneficial because a student will only need to complete **three of the silver or gold challenges** instead of all six. 
 
