@@ -2,10 +2,11 @@
 
 ### Android 202 + iOS 202 Project Rubric
 
-**Project Documents - WILL NOT BE AVAILABLE UNTIL MONDAY**
+**LINKS WILL NOT BE AVAILABLE UNTIL MONDAY**
 
-  - [Android 201 Project]()
-  - [Swift 201 Project]()
+#### [Workshop Schedule]()
+#### [Android 201 Project]()
+#### [Swift 201 Project]()
 
 This week there are two additional pieces to the rubric. Code Style, OOP, Best Practices, and Design and a Platinum challenge. Last lab week we went over code style, OOP, and best practices. This lab week, we are going to do workshops on Monday and Tuesday covering these topics again. The platinum challenge is here to raise the bar a little more. Keep in mind, you can achieve 80% by completing the bronze challenge with fantastic design, code style, and good principles.
 
