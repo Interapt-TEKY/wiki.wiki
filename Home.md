@@ -8,9 +8,11 @@
 #### [Android 201 Project]()
 #### [Swift 201 Project]()
 
+***
+
 This week there are **two additional parts** to the rubric. Code Style, OOP, Best Practices, and Design and a Platinum challenge. Last lab week we went over code style, OOP, and best practices. This lab week, we are going to do workshops on Monday and Tuesday covering these topics again. The platinum challenge is here to raise the bar. Keep in mind, you can still achieve 80% by completing the bronze challenge with fantastic design, code style, and good principles. 
 
-We will grade on a curve.
+**We will grade on a curve.**
 
   - Code Style, OOP, Best Practices, Design = 20%
   - Base Project = 0% - 40%
