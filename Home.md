@@ -7,10 +7,9 @@
   - [Android 201 Project]()
   - [Swift 201 Project]()
 
-This week there is an additional piece to the rubric. Code Style, OOP, Best Practices, and Design. Last lab week we went over code style, OOP, and best practices. This lab week, we are going to do workshops on Monday and Tuesday covering these topics again.
+This week there are two additional pieces to the rubric. Code Style, OOP, Best Practices, and Design and a Platinum challenge. Last lab week we went over code style, OOP, and best practices. This lab week, we are going to do workshops on Monday and Tuesday covering these topics again. The platinum challenge is here to raise the bar a little more. Keep in mind, you can achieve 80% by completing the bronze challenge with fantastic design, code style, and good principles.
 
   - Code Style, OOP, Best Practices, Design = 20%
-
   - Base Project = 0% - 50%
   - Bronze = 60%
   - Silver = 70%
