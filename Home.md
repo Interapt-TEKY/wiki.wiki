@@ -1,16 +1,21 @@
-## Current Week - Week 5
+## Current Week - Week 6
 
-### Java 152 + Swift 152 Project Rubric
+### Android 202 + iOS 202 Project Rubric
 
-- [Java 152 Projects Details](https://drive.google.com/open?id=0B6unDEKWCZhvYWJsQ1FyaUZ4SXc)
-- [Swift 152 Projects Details](https://drive.google.com/open?id=0B6unDEKWCZhvaGpreDdfdXdqWXM)
+**Project Documents - WILL NOT BE AVAILABLE UNTIL MONDAY**
 
-**This rubric totals to 120%**. We discussed this in class and determined that having a total greater than 100% would be beneficial because a student will only need to complete **three of the silver or gold challenges** instead of all six. 
+  - [Android 201 Project]()
+  - [Swift 201 Project]()
 
-  - Each base project is worth 20%.
-  - Each bronze challenge is worth 1/3 of 20%.
-  - Each silver challenge is worth 1/3 of 20%.
-  - Each gold challenge is worth 1/3 of 20%.
+This week there is an additional piece to the rubric. Code Style, OOP, Best Practices, and Design. Last lab week we went over code style, OOP, and best practices. This lab week, we are going to do workshops on Monday and Tuesday covering these topics again.
+
+  - Code Style, OOP, Best Practices, Design = 20%
+
+  - Base Project = 0% - 50%
+  - Bronze = 60%
+  - Silver = 70%
+  - Gold = 80%
+  - Platinum = 90%
 
 ## Resources
   - [Gold Badge Rubric](https://drive.google.com/open?id=1ZR2HaOsMY9qo_uzLB0dt_da9e5doZ-_Sx9MI4fvS_wM)
@@ -82,3 +87,17 @@
 ## Week 4
 
   Android and iOS Tracks have separate wikis. Look for them in the side bar 🙂
+
+## Week 5
+
+### Java 152 + Swift 152 Project Rubric
+
+- [Java 152 Projects Details](https://drive.google.com/open?id=0B6unDEKWCZhvYWJsQ1FyaUZ4SXc)
+- [Swift 152 Projects Details](https://drive.google.com/open?id=0B6unDEKWCZhvaGpreDdfdXdqWXM)
+
+**This rubric totals to 120%**. We discussed this in class and determined that having a total greater than 100% would be beneficial because a student will only need to complete **three of the silver or gold challenges** instead of all six. 
+
+  - Each base project is worth 20%.
+  - Each bronze challenge is worth 1/3 of 20%.
+  - Each silver challenge is worth 1/3 of 20%.
+  - Each gold challenge is worth 1/3 of 20%.
