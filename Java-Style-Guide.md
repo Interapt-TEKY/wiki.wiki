@@ -1,4 +1,4 @@
-# Java Style Guide
+# Twitter's Java Style Guide
 
 The intention of this guide is to provide a set of conventions that encourage good code.
 It is the distillation of many combined man-years of software engineering and Java development
