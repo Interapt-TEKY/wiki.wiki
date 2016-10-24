@@ -18,6 +18,7 @@ Introduction to Java
     - [Feedback Form](https://goo.gl/forms/gS78kJZ5NA7bbVv13)
 
 ## Resources
+ - **[Android Style Guide](https://github.com/IzaakPrats/teky-wiki/wiki/Android-Style-Guide)
  - **[Java Style Guide](https://github.com/IzaakPrats/teky-wiki/wiki/Java-Style-Guide)**
  - **Practice / Homework**
     - [CodingBat](http://codingbat.com/java)
