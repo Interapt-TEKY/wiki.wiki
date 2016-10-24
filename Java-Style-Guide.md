@@ -156,9 +156,6 @@ Method declaration continuations.
         .addAll(application.getModules())
         .build();
 
-#### No tabs
-An oldie, but goodie.  We've found tab characters to cause more harm than good.
-
 #### 100 column limit
 You should follow the convention set by the body of code you are working with.
 We tend to use 100 columns for a balance between fewer continuation lines but still easily
