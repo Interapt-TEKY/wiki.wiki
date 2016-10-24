@@ -21,6 +21,7 @@ Introduction to Swift.
 
   **Warning: When looking for resources online, be cautious of the version of Swift. We will be using Swift 3.**
 
+  - **[Swift Style Guide](https://github.com/IzaakPrats/teky-wiki/wiki/Swift-Style-Guide)**
   - **Practice / Homework**
     - [Swift Exercises](https://github.com/IzaakPrats/teky-swift-exercises/wiki)
   - **Resources**
