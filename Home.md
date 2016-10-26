@@ -5,12 +5,12 @@
 **LINKS WILL NOT BE AVAILABLE UNTIL MONDAY**
 
 #### [Workshop Schedule]()
-#### [Android 201 Project](https://drive.google.com/a/interapthq.com/file/d/0B6unDEKWCZhvbVFuMUFTdnZYZms/view?usp=sharing)
-#### [Swift 201 Project](https://drive.google.com/a/interapthq.com/file/d/0B6unDEKWCZhvcmZoTEpFeDlPQ00/view?usp=sharing)
+#### [Android 202 Project](https://drive.google.com/a/interapthq.com/file/d/0B6unDEKWCZhvbVFuMUFTdnZYZms/view?usp=sharing)
+#### [Swift 202 Project](https://drive.google.com/a/interapthq.com/file/d/0B6unDEKWCZhvcmZoTEpFeDlPQ00/view?usp=sharing)
 
 ***
 
-This week there are **two additional parts** to the rubric. Code Style, OOP, Best Practices, and Design and a Platinum challenge. Last lab week we went over code style, OOP, and best practices. This lab week, we are going to do workshops on Monday and Tuesday covering these topics again. The platinum challenge is here to raise the bar. Keep in mind, you can still achieve 80% by completing the bronze challenge with fantastic design, code style, and good principles. 
+This week there are **two additional parts** to the rubric. Code Style, OOP, Best Practices, and Design and a Platinum challenge. Last lab week we went over code style, OOP, and best practices. This lab week, we are going to do workshops on Monday and Tuesday covering these topics again. The platinum challenge is here to raise the bar. Keep in mind, you can still achieve 80% by completing the silver challenge with fantastic design, code style, and good principles. 
 
 **We will grade on a curve.**
 
