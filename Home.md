@@ -1,28 +1,18 @@
-## Current Week - Week 6
+## Week 8
 
-### Android 202 + iOS 202 Project Rubric
+**Help Request Template**
 
-**LINKS WILL NOT BE AVAILABLE UNTIL MONDAY**
+Copy and paste the template into slack and fill in.
 
-#### [Workshop Schedule]()
-#### [Android 202 Project](https://drive.google.com/a/interapthq.com/file/d/0B6unDEKWCZhvbVFuMUFTdnZYZms/view?usp=sharing)
-#### [Swift 202 Project](https://drive.google.com/a/interapthq.com/file/d/0B6unDEKWCZhvcmZoTEpFeDlPQ00/view?usp=sharing)
+`
+*What problem are you having?*
 
-***
+*What code is causing the problem?*
 
-This week there are **two additional parts** to the rubric. Code Style, OOP, Best Practices, and Design and a Platinum challenge. Last lab week we went over code style, OOP, and best practices. This lab week, we are going to do workshops on Monday and Tuesday covering these topics again. The platinum challenge is here to raise the bar. Keep in mind, you can still achieve 80% by completing the silver challenge with fantastic design, code style, and good principles. 
+*What have you done to fix the problem?*
 
-**We will grade on a curve.**
-
-  - Code Style, OOP, Best Practices, Design = 20%
-  - Base Project = 0% - 40%
-  - Bronze = 50%
-  - Silver = 60%
-  - Gold = 70%
-  - Platinum = 80%
-
-## Resources
-  - [Gold Badge Rubric](https://drive.google.com/open?id=1ZR2HaOsMY9qo_uzLB0dt_da9e5doZ-_Sx9MI4fvS_wM)
+*What keywords have you Googled?*
+`
 
 ## Week 1
   - Monday: **Intro to HTML / CSS**
@@ -105,3 +95,26 @@ This week there are **two additional parts** to the rubric. Code Style, OOP, Bes
   - Each bronze challenge is worth 1/3 of 20%.
   - Each silver challenge is worth 1/3 of 20%.
   - Each gold challenge is worth 1/3 of 20%.
+
+## Week 6
+
+### Android 202 + iOS 202 Project Rubric
+
+**LINKS WILL NOT BE AVAILABLE UNTIL MONDAY**
+
+#### [Workshop Schedule]()
+#### [Android 202 Project](https://drive.google.com/a/interapthq.com/file/d/0B6unDEKWCZhvbVFuMUFTdnZYZms/view?usp=sharing)
+#### [Swift 202 Project](https://drive.google.com/a/interapthq.com/file/d/0B6unDEKWCZhvcmZoTEpFeDlPQ00/view?usp=sharing)
+
+***
+
+This week there are **two additional parts** to the rubric. Code Style, OOP, Best Practices, and Design and a Platinum challenge. Last lab week we went over code style, OOP, and best practices. This lab week, we are going to do workshops on Monday and Tuesday covering these topics again. The platinum challenge is here to raise the bar. Keep in mind, you can still achieve 80% by completing the silver challenge with fantastic design, code style, and good principles. 
+
+**We will grade on a curve.**
+
+  - Code Style, OOP, Best Practices, Design = 20%
+  - Base Project = 0% - 40%
+  - Bronze = 50%
+  - Silver = 60%
+  - Gold = 70%
+  - Platinum = 80%
