@@ -94,7 +94,7 @@ Please use this template when creating help requests. You can copy and paste dir
   - Each silver challenge is worth 1/3 of 20%.
   - Each gold challenge is worth 1/3 of 20%.
 
-## Week 6
+## Week 7
 
 ### Android 202 + iOS 202 Project Rubric
 
