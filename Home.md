@@ -2,17 +2,15 @@
 
 **Help Request Template**
 
-Copy and paste the template into slack and fill in.
+Copy and paste the template into slack and fill in. You must have all fields filled.
 
-`
-*What problem are you having?*
+    *What problem are you having?*
 
-*What code is causing the problem?*
+    *What code is causing the problem?*
 
-*What have you done to fix the problem?*
+    *What have you done to fix the problem?*
 
-*What keywords have you Googled?*
-`
+    *What keywords have you Googled?*
 
 ## Week 1
   - Monday: **Intro to HTML / CSS**
