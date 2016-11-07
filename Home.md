@@ -2,7 +2,7 @@
 
 **Help Request Template**
 
-Copy and paste the template into slack and fill in. You must have all fields filled.
+Please use this template when creating help requests. You can copy and paste directly into Slack. You must have all fields filled.
 
     *What problem are you having?*
 
