@@ -6,6 +6,8 @@
 
 Please use this template when creating help requests. You can copy and paste directly into Slack. You must have all fields filled.
 
+Code snippets should be the fewest lines possible. 
+
     *What problem are you having?*
 
     *What code is causing the problem?*
@@ -13,6 +15,18 @@ Please use this template when creating help requests. You can copy and paste dir
     *What have you done to fix the problem?*
 
     *What keywords have you Googled?*
+
+**Example**
+
+> **What problem are you having?**
+> TOOD
+> **What code is causing the problem?**
+> TODO
+> **What have you done to fix the problem?**
+> TODO
+> **What keywords have you Googled?**
+> TODO
+
 
 ## Week 1
   - Monday: **Intro to HTML / CSS**
