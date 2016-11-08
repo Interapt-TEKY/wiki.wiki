@@ -19,13 +19,21 @@ Code snippets should be the fewest lines possible.
 **Example**
 
 > **What problem are you having?**
-> TOOD
+>
+> TODO
+>
 > **What code is causing the problem?**
+>
 > TODO
+>
 > **What have you done to fix the problem?**
+>
 > TODO
+>
 > **What keywords have you Googled?**
+>
 > TODO
+>
 
 
 ## Week 1
