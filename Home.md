@@ -2,11 +2,13 @@
 
 ### Android + iOS 302
 
-**Help Request Template**
+#### Help Requests
 
 Please use this template when creating help requests. You can copy and paste directly into Slack. You must have all fields filled.
 
 Code snippets should be the fewest lines possible. 
+
+Help Request Template
 
     *What problem are you having?*
 
@@ -16,25 +18,19 @@ Code snippets should be the fewest lines possible.
 
     *What keywords have you Googled?*
 
-**Example**
+Help Request Example
 
-> **What problem are you having?**
->
-> TODO
->
-> **What code is causing the problem?**
->
-> TODO
->
-> **What have you done to fix the problem?**
->
-> TODO
->
-> **What keywords have you Googled?**
->
-> TODO
->
+**What problem are you having?**   
+TODO
 
+**What code is causing the problem?**  
+TODO
+
+**What have you done to fix the problem?**  
+TODO
+
+**What keywords have you Googled?**  
+TODO
 
 ## Week 1
   - Monday: **Intro to HTML / CSS**
