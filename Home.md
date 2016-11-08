@@ -8,7 +8,7 @@ Please use this template when creating help requests. You can copy and paste dir
 
 Code snippets should be the fewest lines possible. 
 
-Help Request Template
+**Template**
 
     *What problem are you having?*
 
@@ -18,7 +18,7 @@ Help Request Template
 
     *What keywords have you Googled?*
 
-Help Request Example
+**Example**
 
 **What problem are you having?**   
 TODO
